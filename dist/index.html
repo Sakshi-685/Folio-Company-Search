@@ -1,7 +1,67 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Folio · Company directory</title><link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="search.js"></script><script defer src="app.js"></script></head>
-<body><header><div class="wrap top"><a href="./" class="brand" aria-label="Folio directory home"><i aria-hidden="true">▤</i> Folio</a><span>Company directory</span></div></header>
-<main class="wrap"><section class="intro"><div><h1>Company search</h1><p>Find an Indian company by its registered name, former name or company number.</p></div><div class="inventory"><strong id="total">600</strong><span>company records</span></div></section>
-<section class="controls" aria-label="Search and filters"><label for="q">Search directory</label><div class="input-box"><span aria-hidden="true">⚲</span><input id="q" type="search" placeholder="Enter a company name or number" autocomplete="off"></div>
-<div class="filters"><label>State<select id="state"><option value="">All states</option></select></label><label>Status<select id="status"><option value="">All statuses</option></select></label><button id="reset" type="button">Reset search</button></div></section>
-<section class="results" aria-labelledby="title"><div class="result-head"><h2 id="title">Directory</h2><span role="status" id="count"></span></div><div id="list"></div><p id="empty" hidden></p><div class="paging" id="paging"><button id="prev">Previous</button><span id="pages"></span><button id="next">Next</button></div></section><noscript>Please enable JavaScript to search the directory.</noscript></main><footer class="wrap">Folio Directory <span>FileSure assignment dataset · Fictional companies</span></footer></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Folio · Company directory</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="data.js"></script>
+    <script defer src="search.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a href="./" class="brand" aria-label="Folio directory home">
+        <i aria-hidden="true">▤</i> Folio</a>
+      <span>Company directory</span>
+    </div>
+  </header>
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <h1>Company search</h1>
+      <p>Find an Indian company by its registered name, former name or company number.</p>
+    </div>
+    <div class="inventory">
+      <strong id="total">600</strong>
+      <span>company records</span>
+    </div>
+  </section>
+<section class="controls" aria-label="Search and filters">
+  <label for="q">Search directory</label>
+  <div class="input-box">
+    <span aria-hidden="true">⚲</span>
+    <input id="q" type="search" placeholder="Enter a company name or number" autocomplete="off">
+  </div>
+<div class="filters">
+  <label>State<select id="state">
+    <option value="">All states</option>
+  </select>
+  </label>
+  <label>Status<select id="status">
+    <option value="">All statuses</option>
+  </select>
+  </label>
+  <button id="reset" type="button">Reset search</button>
+</div>
+</section>
+<section class="results" aria-labelledby="title">
+  <div class="result-head">
+    <h2 id="title">Directory</h2>
+    <span role="status" id="count"></span>
+  </div>
+  <div id="list"></div>
+  <p id="empty" hidden></p>
+  <div class="paging" id="paging">
+    <button id="prev">Previous</button>
+    <span id="pages"></span>
+    <button id="next">Next</button>
+  </div>
+</section>
+  <noscript>Please enable JavaScript to search the directory.</noscript>
+</main>
+  <footer class="wrap">Folio Directory <span>FileSure assignment dataset · Fictional companies</span>
+  </footer>
+</body>
+</html>
